@@ -1,4 +1,6 @@
 name: Verify via Blockscout
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:

@@ -1,4 +1,6 @@
 name: Final Deploy & Verify PENNIES CHEQ
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:

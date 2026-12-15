@@ -1,4 +1,6 @@
 name: Verify PENNIES CHEQ (Standard JSON with IR)
+permissions:
+  contents: read
 
 on:
   push:

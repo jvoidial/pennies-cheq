@@ -1,4 +1,6 @@
 name: Verify via Sourcify
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:

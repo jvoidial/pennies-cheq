@@ -1,4 +1,6 @@
 name: Random Airdrop
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:

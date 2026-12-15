@@ -1,4 +1,6 @@
 name: Verify PENNIES CHEQ via Base Explorer
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:

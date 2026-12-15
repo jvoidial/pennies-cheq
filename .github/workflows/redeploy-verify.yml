@@ -1,4 +1,6 @@
 name: Redeploy & Verify PENNIES CHEQ
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:
