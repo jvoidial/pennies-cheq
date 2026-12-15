@@ -1,4 +1,6 @@
 name: Verify PENNIES CHEQ via Standard JSON
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:

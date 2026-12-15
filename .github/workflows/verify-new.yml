@@ -1,4 +1,6 @@
 name: Verify New PENNIES CHEQ
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:

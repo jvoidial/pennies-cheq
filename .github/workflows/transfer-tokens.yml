@@ -1,4 +1,6 @@
 name: Transfer PENNIES CHEQ to Base Wallet
+permissions:
+  contents: read
 
 on:
   workflow_dispatch:
